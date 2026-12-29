@@ -1,7 +1,7 @@
 # 🛡️ End-to-End DevSecOps Pipeline
 
 ![Build Status](https://github.com/ozknnberat/end-to-end-devsecops-pipeline/actions/workflows/main.yml/badge.svg)
-![Python](https://img.shields.io/badge/Python-3.9-blue?logo=python)
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
 ![Security](https://img.shields.io/badge/Security-Shift%20Left-green)
 
 Bu proje, modern yazılım geliştirme süreçlerinde **güvenliği** en başa taşıyan (Shift-Left) kapsamlı bir **CI/CD (Sürekli Entegrasyon/Sürekli Dağıtım)** hattını simüle eder.
